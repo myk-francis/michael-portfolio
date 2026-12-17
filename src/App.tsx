@@ -4,6 +4,7 @@ import Contact from "./components/Contact";
 import FeaturedProjects from "./components/FeaturedProjects";
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
+import MobileDesignShowcase from "./components/MobileDesignShowcase";
 import Resume from "./components/Resume";
 import Skills from "./components/Skills";
 import Work from "./components/Work";
@@ -56,6 +57,7 @@ function App(): JSX.Element {
         <Home />
         <About />
         <FeaturedProjects />
+        <MobileDesignShowcase />
         <Skills />
         <Work />
         <Contact />
